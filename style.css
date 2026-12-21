@@ -25,6 +25,9 @@ main p{font:clamp(16px,1.4vw,23px) var(--serif);letter-spacing:.15em}
 .actions a:first-child:hover{background:white}
 #trailer button{display:inline-flex;gap:14px;align-items:center;letter-spacing:.12em}
 #trailer button:before{content:"▶";font:13px/34px Arial;border:1px solid currentColor;border-radius:50%;width:34px;color:var(--gold)}
+#live button{color:var(--gold);border:1px solid #ffdfa480;padding:15px 24px;margin:8px 0 18px}
+#live button:before{content:"▶";margin-right:14px}
+details{color:#c1cee2;line-height:2;font-size:14px}summary{cursor:pointer}details a{color:var(--gold)}
 body>section:not(#sky),footer{width:min(86%,1160px);margin:auto;padding:90px 0 16px}
 #visit{text-align:center}small{font:14px Georgia,serif;letter-spacing:.23em;color:var(--gold)}
 h2{font:normal clamp(29px,4vw,62px) var(--serif);margin:24px 0}

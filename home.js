@@ -14,18 +14,20 @@ function showMedia(el){
 $('#close').onclick=()=>dialog.close()
 dialog.onclick=e=>{if(e.target===dialog)dialog.close()}
 dialog.onclose=()=>$('#media').replaceChildren()
-if(config.trailer){
+function player(target,label,url){
  const btn=document.createElement('button')
- btn.textContent='历代实机预告 · 48 秒'
+ btn.textContent=label
  btn.onclick=()=>{
  const v=document.createElement('video')
- v.src=config.trailer
+ v.src=url
  v.playsInline=v.controls=true
  showMedia(v)
  v.play().catch(()=>{})
  }
- $('#trailer').replaceChildren(btn)
+ $(target).replaceChildren(btn)
 }
+player('#trailer','观看预告 · 60 秒',config.trailer)
+player('#live','生存模式连续实录 · 21 秒',config.gameplay)
 const repo=location.hostname.endsWith('.github.io')?'https://github.com/'+location.hostname.split('.')[0]+'/starwalk-campus':''
 if(repo)$('#repo').href=repo
 else $('#repo').textContent='本地预览'
