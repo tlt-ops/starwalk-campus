@@ -6,7 +6,7 @@
 
 ![Life88 广场实机画面](plaza.webp)
 
-[宣传网站](https://tlt-ops.github.io/starwalk-campus/) · [Windows 下载](https://github.com/tlt-ops/starwalk-campus/releases/tag/v88.0) · [Mac 下载](https://github.com/tlt-ops/starwalk-campus/releases/tag/mac-r79)
+[宣传网站](https://tlt-ops.github.io/starwalk-campus/) · Windows 上传中 · [Mac 下载](https://github.com/tlt-ops/starwalk-campus/releases/tag/mac-r79)
 
 ## macOS 13+ · R79 离线 WebGL 测试版
 

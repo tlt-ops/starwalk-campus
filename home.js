@@ -35,12 +35,12 @@ function render(){
  const row=document.createElement('div')
  row.className='row'
  row.textContent='StarWalk88.zip.'+part
- const ready=repo && $('#agree').checked
+  const ready=repo && config.windowsReady && $('#agree').checked
  const el=document.createElement(ready?'a':'span')
  if(ready){
  el.href=repo+'/releases/download/v88.0/'+row.textContent
  el.textContent='下载 '+(part==='001'?'1.40':'1.33')+' GB ↓'
- }else el.textContent=repo?'请先同意协议':'待发布'
+ }else el.textContent=!repo?'待发布':config.windowsReady?'请先同意协议':'上传中，稍后开放'
  row.append(el)
  $('#list').append(row)
 }
