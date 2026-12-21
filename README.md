@@ -1,0 +1,35 @@
+# 星月行纪 · A Journey Under the Stars
+
+**放学了，绕点远路吧。**
+
+《星月行纪》是一款以广东碧桂园学校为原型的免费单人漫游游戏。沿着树荫走过广场，在门廊下看行人经过，或坐进车里，打开雨刷，等一场雷雨过去。没有规定路线，也没有赶着要完成的任务。
+
+![Life88 广场实机画面](plaza.webp)
+
+## 下载与启动
+
+1. 先阅读[用户协议](EULA-zh.txt)和[第三方声明](ThirdPartyNotices.txt)。同意后，从本仓库 **Releases → Life88** 下载 `StarWalk88.zip.001` 和 `StarWalk88.zip.002`。GitHub 自动生成的 Source code 仅含宣传站。
+2. 把两卷放在同一文件夹，保持文件名不变。用 [7-Zip](https://www.7-zip.org/) 解压第一卷，或将 `Merge88.cmd` 放在同一目录，双击合并并校验，再完整解压生成的 ZIP。[查看 SHA-256](SHA256SUMS.txt)
+3. 双击 `StarWalk88\CGSCampus.exe`，保留两个子目录及 `Walk88.bin`。首次加载可能较慢，无需安装虚幻编辑器。
+
+建议 Windows 11 x64，DX12，支持 Shader Model 6.6 原子操作的显卡（如 RTX 20、RX 6000、Intel Arc A 系列或更新型号），预留 9 GB。若缺少 VCRUNTIME 或 MSVCP，请安装[微软 x64 运行库](https://aka.ms/vc14/vc_redist.x64.exe)。
+
+## 漫游指南
+
+| 活动 | 按键 |
+| --- | --- |
+| 探索 | WASD 移动，M 地点，I 室内，F 互动，B 返回户外 |
+| 驾驶 | V 上车，WASD 驾驶，C 视角，空格刹车，G 雨刷，F 下车 |
+| 天气 | T 切换时段与天气，Y 雷雨，U 雨伞 |
+| 记录与玩耍 | H 隐藏界面，P 拍照，X 积木，R 重置 |
+| 设置 | O 设置，F3 帧率 |
+
+**雷雨含闪电，光敏玩家请先按 O 关闭闪光。**
+
+![门廊书窗](book.webp)
+
+Life88 使用 UE5.9 和软件 Lumen，仅提供 Windows x64 离线版。行人与背景车辆沿预设路线移动。宣传片收录早期网页版与 UE5 画面，部分玩法如赛道仅见于旧版。
+
+本作品为非官方艺术模拟。室内、设施及路线含创作处理，请勿用于实际导航或应急疏散。
+
+环境素材来自 Poly Haven（CC0），访客采用 Microsoft Rocketbox（MIT），字形许可见 [OFL](OFL.txt)。更多说明见包内 Licenses 目录。仓库收录宣传站、预告与下载说明，完整 UE 工程未公开。

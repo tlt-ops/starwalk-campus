@@ -1,0 +1,47 @@
+星月行纪
+星月行纪 uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere.
+Unreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved.
+
+环境模型及材质取自 Poly Haven（CC0 1.0）。https://polyhaven.com/license
+校门字形参考霞鹜文楷 TC v1.530，许可及版权见 OFL.txt。
+如本版本含访客或其动作，适用以下 Microsoft Rocketbox 许可。
+
+MIT License
+
+Copyright (c) 2020 Microsoft
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+运行组件与随附声明
+Ogg、Vorbis 和 aoTuV 见 Ogg、Vorbis 开头的文件。
+Microsoft MsQuic、DirectML、Agility SDK 和 XAudio2 见对应文件。XAudio2-Reference-1.0.1.txt 为微软 XAudio 2.9 可再发行组件条款参考，实际组件以随引擎提供的版本及其适用许可为准。
+Intel oneTBB（tbb12、tbbmalloc）见 oneTBB_LICENSE.txt。
+Microsoft ONNX Runtime 见 ORT-1.24.1.txt 及 ORT-1.24.1-Notices.txt。
+Microsoft DbgHelp 信息见 https://learn.microsoft.com/windows/win32/debug/dbghelp-versions
+NVIDIA Nsight Aftermath 2025.5.0（GFSDK_Aftermath_Lib.x64.dll）用于显卡故障诊断。
+Copyright (c) 2017-2023, NVIDIA CORPORATION. All rights reserved.
+第三方组件声明见 Licenses/NVIDIA-Aftermath-ThirdParty.txt。
+SDK 许可及补充条款见 https://docs.nvidia.com/nsight-aftermath/CopyrightAndLicenses/index.html
+以上许可文件均位于 Licenses 目录。另附引擎可能使用的音频、文本、图像和网络组件声明。部分组件可能未在当前版本启用。
+
+Microsoft DbgHelp
+https://learn.microsoft.com/en-us/legal/windows-sdk/license
+https://learn.microsoft.com/en-us/legal/windows-sdk/redist#debugging-tools-for-windows
+https://learn.microsoft.com/en-us/windows/win32/debug/dbghelp-versions
