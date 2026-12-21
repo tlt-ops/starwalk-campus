@@ -1,9 +1,9 @@
 <!doctype html><html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>星月行纪 · 广东碧桂园学校非官方校园探索</title>
-<meta name="description" content="在广东碧桂园学校再走一遍放学路。观看《星月行纪》预告，免费下载 Windows UE5 版或 Mac WebGL 离线版。">
-<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css?v=92">
-<script defer src="runtime.js?v=93"></script><script defer src="home.js?v=93"></script></head><body>
+<meta name="description" content="在《星月行纪》再走一遍放学路。观看 102 版建筑沙盒实录，免费下载 Windows Life88 或 Mac R79 离线漫游版。">
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css?v=102">
+<script defer src="runtime.js?v=102"></script><script defer src="home.js?v=102"></script></head><body>
 <section id="sky">
 <div class="shot"><video id="dusk" poster="99.webp" muted playsinline preload="none" src="dusk.mp4"></video></div>
 <div class="dust" aria-hidden="true"></div>
@@ -14,7 +14,7 @@
 <use href="#star" x="85" y="64"/><use href="#star" x="503" y="36"/><use href="#star" x="177" y="200"/><path d="M409 4a40 40 0 1 0 51 56A44 44 0 0 1 409 4"/></svg>
 <h1>星月行纪</h1><div class="en">A JOURNEY UNDER THE STARS</div>
 <p>广东碧桂园学校 · 非官方校园探索</p>
-<div class="actions"><a href="#get">下载游戏 ↓</a><a href="#album">实机相册</a></div>
+<div class="actions"><a href="#get">下载游戏 ↓</a><a href="#preview">102 版预览</a></div>
 <div id="trailer"></div>
 </main>
 <aside><a href="#visit">向下探索　↓</a><span>UE5 实机画面　/　明日之星</span></aside>
@@ -23,9 +23,21 @@
 <small>01　 /　 EXPLORATION</small><h2>放学了，绕点远路吧。</h2>
 <p>从「明日之星」出发，沿着树荫走到门廊，在书窗前停一会儿。<br>雨来了，撑伞走进内院，或坐进车里，打开雨刷，听一场雷雨。</p>
 <p>按 M 选地点，I 参观室内，V 上车，F 下车。按 T 换个时段，等路灯亮起，再按 P 拍照。</p>
+<article id="preview" aria-labelledby="preview-heading">
+<div class="story">
+<small>开发预览　 /　 BUILD 102</small>
+<h3 id="preview-heading">门廊的碎块，如何落下？</h3>
+<p>第一次命中，门廊掉下了 3 块。连续射击后，共有 21 块脱落，剩下的部分依然连在一起。你可以看到碎块翻转、碰撞，最后堆在地面上。</p>
+<p>约第 13 秒，测试脚本按 J 触发整组倒塌，随后按 R 复原。全程原速，含闪光和撞击声。</p>
+<p class="notice">UE5 游戏沙盒 · 仅供预览，<a href="#get">公开下载版</a>暂未包含。</p>
+</div>
+<a class="reel" href="physics102.mp4" aria-label="播放 102 版建筑沙盒实录，20.5 秒" aria-haspopup="dialog">
+<img src="sandbox102.webp" width="1080" height="608" loading="lazy" alt="游戏中的门廊局部脱落，尘土正在散开">
+<span>▶　播放实录 <time datetime="PT20.5S">00:20.5</time></span>
+</a>
+</article>
 <div id="live"></div>
-<p>新预告《放学之后》采用脚本操作的 UE5 实机画面，含变速剪辑。第 10 秒起展示局部破坏，第 16 秒进入生存模式。两项玩法仍在本地测试，公开下载版暂未包含。</p>
-<p>生存实录保留原速和游戏帧率显示。　<a href="trailer92.mp4">回看 60 秒历代预告 ↗</a></p>
+<p>生存模式仍在测试，实录保留原速和帧率显示。预告《放学之后》为脚本操作的变速剪辑。<br><a href="trailer92.mp4">回看 60 秒历代预告 ↗</a></p>
 <details><summary>实录素材与署名</summary><p>初音未来模型：<a href="https://sketchfab.com/3d-models/hatsune-miku-92448dece7d2479c8169bd5620057cf9">雨宮レン / Hatsune Miku</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。已调整动作、顶点颜色及感染者配色。角色原作：Crypton Future Media, Inc.。其他出镜角色使用 Microsoft Rocketbox（<a href="Licenses/Microsoft-Rocketbox-MIT.md">MIT</a>）。</p></details>
 </section>
 <section id="album"><div class="caption"><div><small>02　 /　 GALLERY</small><h2>校园相册</h2></div>
@@ -34,6 +46,7 @@
 <div class="caption" aria-live="polite"><span id="scene">门廊</span><span id="count"></span></div>
 </section>
 <section id="get"><small>03　 /　 DOWNLOAD</small><h2>下载游戏</h2>
+<p>当前提供两个免费离线漫游版。<a href="#preview">102 版建筑沙盒</a>和生存模式暂未开放下载。</p>
 <p><a href="#win">Windows · UE5</a>　 /　 <a href="#mac">macOS · WebGL</a></p>
 <h3 id="win">Windows x64 · Life88</h3>
 <p>UE5 免费离线版　/　约 2.73 GB<br>

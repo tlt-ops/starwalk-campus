@@ -14,19 +14,26 @@ function showMedia(el){
 $('#close').onclick=()=>dialog.close()
 dialog.onclick=e=>{if(e.target===dialog)dialog.close()}
 dialog.onclose=()=>$('#media').replaceChildren()
-function player(target,label,url){
- const btn=document.createElement('button')
- btn.textContent=label
- btn.onclick=()=>{
+function playVideo(url,label){
  const v=document.createElement('video')
  v.src=url
+ v.setAttribute('aria-label',label)
  v.playsInline=v.controls=true
  showMedia(v)
  v.play().catch(()=>{})
- }
+}
+function player(target,label,url){
+ const btn=document.createElement('button')
+ btn.textContent=label
+ btn.onclick=()=>playVideo(url,label)
  $(target).replaceChildren(btn)
 }
-player('#trailer','观看新预告 · 30 秒',config.trailer)
+$('.reel').onclick=e=>{
+ if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||!dialog.showModal)return
+ e.preventDefault()
+ playVideo(e.currentTarget.href,'102 版建筑沙盒实录')
+}
+player('#trailer','观看《放学之后》 · 30 秒',config.trailer)
 player('#live','生存模式连续实录 · 21 秒',config.gameplay)
 const repo=location.hostname.endsWith('.github.io')?'https://github.com/'+location.hostname.split('.')[0]+'/starwalk-campus':''
 if(repo)$('#repo').href=repo

@@ -8,7 +8,13 @@
 
 [宣传网站](https://tlt-ops.github.io/starwalk-campus/) · [Windows](https://github.com/tlt-ops/starwalk-campus/releases/tag/v88.0) · [Mac 下载](https://github.com/tlt-ops/starwalk-campus/releases/tag/mac-r79)
 
-[30 秒新预告《放学之后》](https://tlt-ops.github.io/starwalk-campus/rush93.mp4) · [60 秒历代宣传片](https://tlt-ops.github.io/starwalk-campus/trailer92.mp4) · [21 秒连续实录](https://tlt-ops.github.io/starwalk-campus/survival-live.mp4)
+## 102 版开发预览 · 建筑沙盒
+
+[观看 20.5 秒 UE5 实录](https://tlt-ops.github.io/starwalk-campus/physics102.mp4)（脚本操作，原速，含闪光和撞击声）。本次测试中，首次命中有 3 块脱落，连续命中后累计 21 块。约第 13 秒单独按 J 演示整组倒塌，随后按 R 复原。分块连接、地面和碰撞均为游戏近似，不能用于真实建筑分析。
+
+Windows Life88 和 Mac R79 仍可下载，均不包含 102 版沙盒或生存玩法。
+
+[30 秒预告《放学之后》](https://tlt-ops.github.io/starwalk-campus/rush93.mp4) · [60 秒历代宣传片](https://tlt-ops.github.io/starwalk-campus/trailer92.mp4) · [21 秒生存实录](https://tlt-ops.github.io/starwalk-campus/survival-live.mp4)
 
 新预告为脚本操作的 UE5 实机变速混剪，00:10 展示局部破坏，00:16 展示生存模式。两项玩法仍在本地测试，公开下载包暂未包含。连续实录保留原速。
 

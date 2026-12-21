@@ -30,6 +30,15 @@ main p{font:clamp(16px,1.4vw,23px) var(--serif);letter-spacing:.15em}
 details{color:#c1cee2;line-height:2;font-size:14px}summary{cursor:pointer}details a{color:var(--gold)}
 body>section:not(#sky),footer{width:min(86%,1160px);margin:auto;padding:90px 0 16px}
 #visit{text-align:center}small{font:14px Georgia,serif;letter-spacing:.23em;color:var(--gold)}
+#preview{display:grid;grid-template-columns:1fr 1.35fr;align-items:center;gap:5%;text-align:left;margin:56px 0 40px;padding:42px 0;border-block:1px solid #ffdfa43d;scroll-margin-top:24px}
+#preview h3{margin:16px 0;font:normal clamp(24px,2.2vw,34px)/1.4 var(--serif)}
+.story p{font-size:15px;line-height:1.9;color:#c1cee2;margin-top:12px}
+.story .notice{color:var(--gold);font-size:14px}
+.notice a{text-decoration:underline;text-underline-offset:4px}
+.reel{display:block;position:relative;overflow:hidden;background:#101f32}
+.reel img{width:100%;height:auto;display:block}
+.reel span{position:absolute;inset:auto 0 0;display:flex;justify-content:space-between;padding:44px 20px 18px;background:linear-gradient(transparent,#020818f2);font-size:15px;letter-spacing:.06em}
+.reel time{font-variant-numeric:tabular-nums}
 h2{font:normal clamp(29px,4vw,62px) var(--serif);margin:24px 0}
 section>p{line-height:2;color:#c1cee2;margin-bottom:28px}
 .caption button{font-size:32px;padding:14px}
@@ -44,6 +53,7 @@ dialog{background:transparent;color:white;border:0;padding:0;overflow:visible}
 dialog::backdrop{background:#020818ef}dialog video,dialog img{display:block;max-width:94vw;max-height:84dvh}
 #close{position:fixed;right:14px;top:4px;font-size:36px;z-index:2;width:48px;text-shadow:0 1px 6px #000}
 @media(max-width:850px){
+#preview{grid-template-columns:1fr;gap:22px;padding:30px 0;margin:34px 0 26px}
 #sky{min-height:max(100svh,690px);align-items:flex-end}
 .shot video{height:61%;left:0;width:100%;object-position:47% center}
 .shot:after{background:linear-gradient(#081426bf,transparent 20%,transparent 32%,#081426 60%)}
