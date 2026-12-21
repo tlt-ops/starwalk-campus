@@ -8,9 +8,9 @@
 
 [宣传网站](https://tlt-ops.github.io/starwalk-campus/) · [Windows](https://github.com/tlt-ops/starwalk-campus/releases/tag/v88.0) · [Mac 下载](https://github.com/tlt-ops/starwalk-campus/releases/tag/mac-r79)
 
-[60 秒宣传片](https://tlt-ops.github.io/starwalk-campus/trailer92.mp4) · [21 秒连续实录](https://tlt-ops.github.io/starwalk-campus/survival-live.mp4)
+[30 秒新预告《放学之后》](https://tlt-ops.github.io/starwalk-campus/rush93.mp4) · [60 秒历代宣传片](https://tlt-ops.github.io/starwalk-campus/trailer92.mp4) · [21 秒连续实录](https://tlt-ops.github.io/starwalk-campus/survival-live.mp4)
 
-宣传片 00:40–00:52 展示开发中的 Windows 生存模式。连续实录为脚本操作的 UE5 实际游戏窗口录制，保留原速。公开下载包暂不含此模式。
+新预告为脚本操作的 UE5 实机变速混剪，00:10 展示局部破坏，00:16 展示生存模式。两项玩法仍在本地测试，公开下载包暂未包含。连续实录保留原速。
 
 出镜模型：[Hatsune Miku / 雨宮レン](https://sketchfab.com/3d-models/hatsune-miku-92448dece7d2479c8169bd5620057cf9)（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，调整动画及配色；原角色 Crypton Future Media, Inc.）、[Microsoft Rocketbox](Licenses/Microsoft-Rocketbox-MIT.md)。
 

@@ -26,7 +26,7 @@ function player(target,label,url){
  }
  $(target).replaceChildren(btn)
 }
-player('#trailer','观看预告 · 60 秒',config.trailer)
+player('#trailer','观看新预告 · 30 秒',config.trailer)
 player('#live','生存模式连续实录 · 21 秒',config.gameplay)
 const repo=location.hostname.endsWith('.github.io')?'https://github.com/'+location.hostname.split('.')[0]+'/starwalk-campus':''
 if(repo)$('#repo').href=repo
