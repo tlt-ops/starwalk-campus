@@ -6,7 +6,15 @@
 
 ![Life88 广场实机画面](plaza.webp)
 
-## 下载与启动
+[宣传网站](https://tlt-ops.github.io/starwalk-campus/) · [Windows 下载](https://github.com/tlt-ops/starwalk-campus/releases/tag/v88.0) · [Mac 下载](https://github.com/tlt-ops/starwalk-campus/releases/tag/mac-r79)
+
+## macOS 13+ · R79 离线 WebGL 测试版
+
+下载 `Campus-WebGL-macOS-Universal.zip`（约 196 MB），解压后双击「星月行纪 · 离线漫游」。包含 Apple 芯片和 Intel 两种架构。启动器在本机打开默认浏览器，需支持 WebGL 2 并开启硬件加速。存档保存在浏览器本地站点数据中。
+
+Mac 版采用 R79 网页场景，玩法与 UE5 版不同。未经 Apple 开发者签名、公证或 Mac 实机验证，系统可能阻止启动。[查看 SHA-256](Mac-SHA256.txt)
+
+## Windows x64 · Life88 下载与启动
 
 1. 先阅读[用户协议](EULA-zh.txt)和[第三方声明](ThirdPartyNotices.txt)。同意后，从本仓库 **Releases → Life88** 下载 `StarWalk88.zip.001` 和 `StarWalk88.zip.002`。GitHub 自动生成的 Source code 仅含宣传站。
 2. 把两卷放在同一文件夹，保持文件名不变。用 [7-Zip](https://www.7-zip.org/) 解压第一卷，或将 `Merge88.cmd` 放在同一目录，双击合并并校验，再完整解压生成的 ZIP。[查看 SHA-256](SHA256SUMS.txt)
